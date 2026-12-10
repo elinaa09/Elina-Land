@@ -20,6 +20,9 @@ btn.addEventListener("click", function () {
          }
 });
 
+
+
+
 const cat = document.getElementById("cat1");
 const catWalk = document.getElementById("cat2");
 
@@ -27,6 +30,7 @@ let catX = 200, catY = 200;
 let mouseX = 200, mouseY = 200;
 let step = 0;
 let faceRight = true;
+let frame = 0;
 
 document.addEventListener("mousemove", (e) => {
     mouseX = e.clientX;
@@ -39,13 +43,14 @@ function sparkle(){
    s.style.position = "fixed";
    s.style.left = (faceRight ? catX - 5 : catX + 140) + "px"; // her rump
    s.style.top = catY + 40 + Math.random() * 20 + "px";
-   s.style.color = ["hotpink", "gold", "deepskyblue"][Math.floor(Math.random() * 3)];
+   const colours = ["#d9e2d5", "#000000", "#8398a2", "#1c1e1a"];
+   s.style.color = colours[Math.floor(Math.random() * colours.length)];
    s.style.fontSize = "18px"
    s.style.fontWeight = "bold";
    s.style.pointerEvents = "none";
    s.style.zIndex = 99998;
-    document.body.appendChild(s);
-    setTimeoutt(() => s.remove(), 700);
+   document.body.appendChild(s);
+   setTimeout(() => s.remove(), 700);
 }
 
 setInterval(() => {
@@ -63,7 +68,7 @@ setInterval(() => {
   }
 
   const eyes = moving ? "o.o" : "^.^";
-  const legs =  moving && step ? "\\|    |/" : "/|    |\\";
+  const legs = moving && step ? "\\|    |/" : "/|    |\\";
 
   if (faceRight) {
      // head on the right, body + tail on the left
@@ -80,7 +85,7 @@ setInterval(() => {
        "( " + eyes + " )~~~~~\n" +
        " > u <\n" +
        "(         )\n" +
-        " " + legs;
+       " " + legs;
   }
 
   cat.style.left = catX + "px";

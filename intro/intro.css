@@ -21,6 +21,13 @@ height: 500px;
 width: auto;
 }
 
+.title {
+  font-family: "Gochi Hand", cursive;
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
 .wave1-img{
     height: 200px;
     width: auto;
@@ -35,6 +42,28 @@ width: auto;
   border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
   transform: rotate(-1deg);
 }
+
+.card h2 {
+  font-family: "Gochi Hand", cursive;
+  margin-bottom: 10px;
+}
+
+.card ul {
+  list-style: none;
+
+}
+
+.card a {
+  display:  inline-block;
+  margin: 5px 10px 5px 0;
+  padding: 5px 15px;
+  background:#ffe66d;
+  border: 2 px solid black;
+  border-radius: 15px;
+  color: black;
+  text-decoration: none;
+}
+
 
 .hero {
   min-height: 100vh;

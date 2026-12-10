@@ -91,3 +91,16 @@ setInterval(() => {
   cat.style.left = catX + "px";
   cat.style.top = catY + "px";
 }, 60); 
+
+const bubble = document.getElementById("bubble");
+const catWords = ["meow!", "feed me code", "pet me more", "i want momo", "purrr..."];
+
+cat.addEventListener("click", function () {
+     console.log("cat clicked!"); 
+    bubble.textContent = catWords[Math.random() * catWords.length]
+    bubble.style.display = "block";
+
+    setTimeout(function() {
+       bubble.style.display = "none";
+    }, 1500);
+    });

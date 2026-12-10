@@ -83,7 +83,8 @@ width: auto;
   top: 0;
   left: 0;
   z-index: 9999;
-  pointer-events: none;
+  pointer-events: auto;
+  cursor: pointer;
   white-space: pre;
   margin: 0;
   font-family:"Courier New", monospace ;
@@ -120,7 +121,7 @@ width: auto;
   position: absolute;
   bottom: 100%;               /* sits right above the cat */
   left: 40px;
-  background: white;
+  background: black;
   padding: 5px 12px;
   border: 2px solid black;
   border-radius: 15px;

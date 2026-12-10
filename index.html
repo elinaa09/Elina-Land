@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"></html>
+<html lang="en">
 <head>
 
 <meta charset="UTF-8"> 
@@ -10,9 +10,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Patrick+Hand&display=swap" rel="stylesheet">
   
 <link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../wheel.css">
 </head>
 
 <body>
+  <div class="center">
    <h1 class="title">Welcome to Elina Land </h1>
 
    <!-- doodle -->
@@ -24,6 +26,14 @@
      <button id="enterBtn" class="doodle-btn">lesss goo</button>
   </div>
 
+<!-- wheel -->
+ <div class="wheel-area">
+  <h2>spin for a game!</h2>
+  <div class="pointer">▼</div>
+  <div id="wheel"></div>
+  <button id="spinBtn" class="doodle-btn">spin me!</button>
+  <p id="wheelResult"></p>
+ </div>
 
 <!-- cat -->
 
@@ -42,6 +52,7 @@
  <audio id="clickSound" src="assets/click.mp3"></audio>
 
  <script src="../script.js"></script>
+ <script src="../wheel.js"></script>
 
 </body>
 <html>

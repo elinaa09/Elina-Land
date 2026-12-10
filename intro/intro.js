@@ -3,7 +3,7 @@ bgMusic.loop = true;
 
 const clickSound = new Audio("../sounds/click.mp3");
 
-
+// waving
 const frames = [
     "../assets/wave1.png",
     "../assets/wave2.png"

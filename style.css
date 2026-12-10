@@ -2,15 +2,13 @@
     box-sizing: border-box;
     margin:0;
     padding:0;
-    box-sizing: border-box;
 }
 
 body {
   min-height: 100vh;
-  background-image: url("assets/paperbg.jpg");
+  background-image: url("assets/elinastrar.jpg");
   background-size: cover;        
   background-position: center;
-  background-repeat: no-repeat;
   background-attachment: fixed;  
 }
 
@@ -20,11 +18,38 @@ body {
   flex-direction: column;     /* puts the buttons in a column */
   justify-content: center;    /* centers up and down */
   align-items: center;        /* centers left and right */
-  gap: 10px;                  /* space between the buttons */
+  gap: 25px;  
+  padding: 20px;
+  text-align: center;              
 }
-
 
 .bg-img{
 height: 500px;
 width: auto;
 }
+
+.title{
+  font-family: "Gochi Hand", cursive;
+  font-size: 3.5rem;
+  transform: rotate(-2deg);
+}
+
+.doodle-box {
+  background: white;
+  max-width: 500px;
+  padding: 20px;
+  border: 3px solid black;
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+}
+
+.doodle-box p {
+  margin: 8px 0;
+}
+
+@keyframes wiggle {
+  0%   { transform: rotate(-3deg); }
+  50%  { transform: rotate(3deg); }
+  100% { transform: rotate(-3deg); }
+}
+
+

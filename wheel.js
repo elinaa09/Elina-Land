@@ -1,8 +1,9 @@
 const games = [
-   { name: "Racer",    link: "racer/racer.html" },
-   { name: "Game 2",   link: "game2.html" },
-   { name: "Game 3",   link: "game3.html" },
-   { name: "Game 4",   link: "game4.html" },
+   { name: "Racer",        link: " https://elinaa09.github.io/Racer/" },
+   { name: "Runner",       link: " https://elinaa09.github.io/Runner/" },
+   { name: "Type racer",   link: " https://elinaa09.github.io/Type-racer/" },
+   { name: "Wordle",       link: " https://elinaa09.github.io/Wordle/" },
+   {name: "Meme IQ",       link: "https://elinaa09.github.io/Meme-IQ/" },
 
 ];
 

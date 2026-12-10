@@ -1,0 +1,21 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: column;
+    justify-content: center;
+    gap: 20px;
+    font-family: "Patrick Hand", cursive;
+    font-size: 1.3rem;
+}
+
+h1{
+    font-family: "Gochi Hand", cursive; font-size: 3rem; margin: 0;
+}
+
+.pointer {
+    font-size: 2.5rem;
+    margin-bottom: -25px;
+    z-index: 2;
+}  

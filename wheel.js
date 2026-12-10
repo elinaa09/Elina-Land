@@ -7,7 +7,7 @@ const games = [
 
 ];
 
-const colours = ["#ffe66d", "#ff8fab", "#8ecae6", "#b5e48c"];
+const wheelColours = ["#ffe66d", "#ff8fab", "#8ecae6", "#b5e48c", "#b689d7"];
 
 const wheel = document.getElementById("wheel");
 const spinBtn = document.getElementById("spinBtn");

@@ -36,6 +36,8 @@ width: auto;
 
 .doodle-box {
   background: white;
+  font-size: 2rem;          
+  padding: 15px 40px;       
   max-width: 500px;
   padding: 20px;
   border: 3px solid black;
@@ -44,6 +46,29 @@ width: auto;
 
 .doodle-box p {
   margin: 8px 0;
+}
+
+.doodle-btn {
+  font-family: "Gochi Hand", cursive;
+  font-size: 2rem;          
+  padding: 15px 40px;       
+  background: #ffe66d;
+  border: 3px solid black;
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+  cursor: pointer;
+}
+
+.sticky {
+  position: absolute;
+  left: 600px;
+  right: 80px;
+  background: #ffe66d;
+  padding: 15px;
+  width: 150px;
+  font-family: "Patrick Hand", cursive;
+  font-size: 1.2rem;
+  border: 2px solid black;
+  box-shadow: 4px 4px 0 black;
 }
 
 @keyframes wiggle {
@@ -88,4 +113,20 @@ width: auto;
     margin-top: -8px;
     padding: 12px;
     font-size: 85%;
-  }}
+  }};
+  
+#bubble {
+  display: none;              /* hidden until she's clicked */
+  position: absolute;
+  bottom: 100%;               /* sits right above the cat */
+  left: 40px;
+  background: white;
+  padding: 5px 12px;
+  border: 2px solid black;
+  border-radius: 15px;
+  font-family: "Patrick Hand", cursive;
+  font-size: 1.1rem;
+  white-space: nowrap;
+  -webkit-text-stroke: 0;     /* stops the bold cat outline affecting the text */
+  color: black;
+}

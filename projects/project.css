@@ -1,0 +1,51 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background-image: url("../assets/elinaland.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: "Patrick Hand", cursive;
+    font-size: 1.2rem;
+    padding: 30px;
+    text-align: center;
+}
+
+.title{
+    font-family: "Gochi Hand", cursive;
+    font-size: 3rem;
+}
+
+.sign {
+    display: inline-block;
+    margin: 15px 0 30px;
+    padding: 5px 15px;
+    background: white;
+    border:2px dashed black;
+}
+
+.showroom {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.show {
+    width: 280px;
+    background: white;
+    padding: 20px;
+    border: 3px solid black;
+    border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+    box-shadow: transform 0.02s;
+}
+
+.show:hover {
+  transform: rotate(0deg) scale(1.05) !important;   /* straightens up when you look at it */
+}
+
+

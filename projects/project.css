@@ -48,4 +48,47 @@ body {
   transform: rotate(0deg) scale(1.05) !important;   /* straightens up when you look at it */
 }
 
+.show h2 {
+    font-family: "Gochi Hand", cursive;
+    margin-bottom: 10px; 
+}
+
+.price {
+  display: inline-block;
+  margin: 10px 0;
+  padding: 3px 10px;
+  background: #ff8fab;
+  border: 2px solid black;
+  transform: rotate(-3deg);
+}
+
+.show a,
+.review-btn {
+   display: inline-block;
+   margin: 5px; 
+   padding: 5px 15px;
+   background: #ffe66d;
+   border: 2px solid black ;
+   border-radius: 15px;
+   color: #000;
+   text-decoration: none;
+   font-family:"Patrick Hand", cursive;
+   font-size: 1.1rem;
+   cursor: pointer;
+}
+
+.review {
+    margin-top: 10px;
+    font-style: italic;
+}
+
+.back {
+    display: inline-block;
+    margin-top: 40px;
+    font-family: "Gochi Hand", cursive;
+    font-size: 1.5rem;
+    color: black;
+}
+
+
 

@@ -114,14 +114,14 @@ width: auto;
     margin-top: -8px;
     padding: 12px;
     font-size: 85%;
-  }};
+  }}
   
 #bubble {
   display: none;              /* hidden until she's clicked */
   position: absolute;
   bottom: 100%;               /* sits right above the cat */
   left: 40px;
-  background: black;
+  background: rgb(255, 252, 252);
   padding: 5px 12px;
   border: 2px solid black;
   border-radius: 15px;
@@ -130,4 +130,4 @@ width: auto;
   white-space: nowrap;
   -webkit-text-stroke: 0;     /* stops the bold cat outline affecting the text */
   color: black;
-}
+};

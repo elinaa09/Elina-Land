@@ -96,8 +96,8 @@ const bubble = document.getElementById("bubble");
 const catWords = ["meow!", "feed me code", "pet me more", "i want momo", "purrr..."];
 
 cat.addEventListener("click", function () {
-     console.log("cat clicked!"); 
-    bubble.textContent = catWords[Math.random() * catWords.length]
+    console.log("cat clicked!"); 
+    bubble.textContent = catWords[Math.floor(Math.random() * catWords.length)];
     bubble.style.display = "block";
 
     setTimeout(function() {

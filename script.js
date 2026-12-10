@@ -2,9 +2,9 @@ const btn = document.getElementById("enterBtn");
 const clickSound = document.getElementById("clickSound");
 
 const messages = [
-  "I said DON'T ",
-  "Okay... are you sure?",
-  "Fine, fine. Come in! "
+  "Are you ready ",
+  "lol you are not, try again",
+  "hehe :D"
 ];
 
 let clicks = 0;

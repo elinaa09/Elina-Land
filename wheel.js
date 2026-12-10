@@ -23,11 +23,11 @@ wheel.style.background = "conic-gradient(" + parts.join(", ") + ")";
 
 games.forEach(function (game, i) {
   const lable = document.createElement("span");
-  lable.className = "label";
+  lable.className = "lable";
   lable.textContent = game.name;
   const angle = i * slice + slice / 2;
   lable.style.transform = "translate(-50%, -50%) rotate(" + angle + "deg)translateY(-95px)";
-  wheel.appendChild(label);
+  wheel.appendChild(lable);
 });
 
 //  spin
@@ -48,7 +48,7 @@ spinBtn.addEventListener("click", function () {
     setTimeout(function () {
     window.location.href = game.link;
         }, 1500);
-    }, 1500);
-}, 4000) ;
+        }, 4000);
+});
 
 

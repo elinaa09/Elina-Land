@@ -60,8 +60,8 @@ width: auto;
 
 .sticky {
   position: absolute;
-  left: 500px;
-  right: 80px;
+  left: 20%;
+  right: 80%;
   background: #ffe66d;
   padding: 15px;
   width: 150px;

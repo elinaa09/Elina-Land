@@ -62,5 +62,27 @@ setInterval(() => {
     sparkle();
   }
 
+  const eyes = moving ? "o.o" : "^.^";
+  const legs =  moving && step ? "\\|    |/" : "/|    |\\";
 
+  if (faceRight) {
+     // head on the right, body + tail on the left
+     catWalk.textContent =
+      "      /\\_/\\\n" +
+      "~~~~~( " + eyes + " )\n" +
+      "      > u <\n" +
+      "(         )\n" +
+       "  " + legs;
+  } else {
+     // head on the left, body + tail on the right
+      catWalk.textContent =
+       " /\\_/\\\n" +
+       "( " + eyes + " )~~~~~\n" +
+       " > u <\n" +
+       "(         )\n" +
+        " " + legs;
+  }
 
+  cat.style.left = catX + "px";
+  cat.style.top = catY + "px";
+}, 60); 

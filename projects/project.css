@@ -53,14 +53,6 @@ body {
     margin-bottom: 10px; 
 }
 
-.price {
-  display: inline-block;
-  margin: 10px 0;
-  padding: 3px 10px;
-  background: #ff8fab;
-  border: 2px solid black;
-  transform: rotate(-3deg);
-}
 
 .show a,
 .review-btn {
@@ -77,10 +69,6 @@ body {
    cursor: pointer;
 }
 
-.review {
-    margin-top: 10px;
-    font-style: italic;
-}
 
 .back {
     display: inline-block;

@@ -38,6 +38,7 @@ const factNote = document.getElementById("factNote");
 
 jar.addEventListener("click", function(){
     factNote.textContent = facts[Math.floor(Math.random() * facts.length)];
+    factNote.style.display = "block";
 });
 
 

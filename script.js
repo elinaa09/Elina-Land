@@ -149,6 +149,16 @@ cat.addEventListener("click", function () {
       }
    }
 
-   setInterval(makeStar, 1200); // a new star every 1.2 seconds
+   setInterval(makeStar, 1200) // a new star every 1.2 seconds
+
+   const copyBtn = document.getElementById("copyBtn");
+
+   copyBtn.addEventListener("click", function(){
+      navigator.clipboard.writeText("elinapande08@gmail.com");
+      copyBtn.textContent = "copied :)";
+   });
+
+
+
 
    

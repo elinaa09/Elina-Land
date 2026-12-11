@@ -60,8 +60,8 @@ width: auto;
 
 .sticky {
   position: absolute;
-  left: 20%;
-  right: 80%;
+  left: 50%;
+  right: 50%;
   background: #ffe66d;
   padding: 15px;
   width: 150px;
@@ -131,3 +131,40 @@ width: auto;
   -webkit-text-stroke: 0;     /* stops the bold cat outline affecting the text */
   color: black;
 };
+
+
+/* star */
+.star {
+  position: fixed;
+  top: -40px;
+  font-size: 22px;
+  color: #ffe66d;
+  -webkit-text-stroke: 1.5px black;
+  cursor: pointer;
+  user-select: none;
+  z-index: 9000;
+  animation: fall Linear forwards;
+}
+
+@keyframes fall {
+  to { transform: translateY(110vh) rotate(360);}
+}
+
+/* when caught*/
+.start.caught {
+  animation: spinBurst 0.5s forwards;
+}
+
+@keyframes spinBurst {
+  to { transform: scale(3) rotate(720deg); opacity:0; }
+}
+
+/* the little sparkle bits */
+.bit {
+  position: fixed;
+  font-size: 14px;
+  color: #ff8fab;
+  pointer-events: none;
+  z-index: 9001;
+  transition: transform 0.5s, opacity 0.5s;
+}

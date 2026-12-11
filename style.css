@@ -61,6 +61,7 @@ width: auto;
 .sticky {
   position: absolute;
   top:15%;
+  border: 85%;
   left: 50%;
   right: 50%;
   background: #ffe66d;

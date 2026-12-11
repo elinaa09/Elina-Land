@@ -1,7 +1,7 @@
-const bgMusic = new Audio("../sounds/bg.mp3");
+const bgMusic = new Audio("assets/bg.mp3");
 bgMusic.loop = true;
 
-const clickSound = new Audio("../sounds/click.mp3");
+const clickSound = new Audio("assets/click.mp3");
 
 // waving
 const frames = [

@@ -21,15 +21,19 @@ body {
 }
 
 .section-title {
-    display: inline-block;
-    font-family:"Gochi Hand", cursive;
-    font-size: 2 rem;
-    background:#ffe66d;
-    border: 3px solid black;
-    padding: 5px 25px;
-    margin: 40px 0 25px;
-    transform: rotate3d(-2deg)
+  background: white;
+  display: inline-block;
+  font-family: "Patrick Hand", cursive;
+  font-size: 2rem;          
+  padding: 15px 40px;       
+  max-width: 500px;
+  padding: 20px;
+  border: 3px solid black;
+  margin: 40px 0 25px;
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+  transform: rotate(-2deg);
 }
+
 
 .sign {
     display: inline-block;
@@ -40,19 +44,37 @@ body {
 }
 
 .showroom {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
     gap: 50px;
+    max-width: 1100px;
+    margin: 0 auto;
 }
 
 .show {
-    width: 280px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
     background: white;
     padding: 20px;
     border: 3px solid black;
     border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
-    box-shadow: transform 0.02s;
+    text-align: left; 
+    transition: transform 0.2s;
+}
+
+.show img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border: 2px solid black;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.show p {
+    flex-grow: 1;
+    margin-bottom: 10px;
 }
 
 .show:hover {
@@ -64,22 +86,22 @@ body {
     margin-bottom: 10px; 
 }
 
-
-.show a,
-.review-btn {
-   display: inline-block;
-   margin: 5px; 
-   padding: 5px 15px;
-   background: #ffe66d;
-   border: 2px solid black ;
-   border-radius: 15px;
-   color: #000;
-   text-decoration: none;
-   font-family:"Patrick Hand", cursive;
-   font-size: 1.1rem;
-   cursor: pointer;
+.show::before {
+    content: "";
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    width: 80px;
+    height: 25px;
+    background:rgba(255, 230, 109, 0.8);
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    transform: translateX(-50%) rotate(-4deg);
 }
 
+
+.show a{
+    align-self: flex-start;
+}
 
 .back {
     display: inline-block;

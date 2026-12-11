@@ -16,7 +16,7 @@ btn.addEventListener("click", function () {
         btn.textContent = messages[clicks];
         clicks++;
      } else {
-         window.location.href = "intro/intro.html";
+         window.location.href = "../intro/intro.html";
          }
 });
 

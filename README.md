@@ -11,6 +11,11 @@ Elina Land is my doodle-style portfolio, built with HTML, CSS, JavaScript, and a
 
 
 
+<img width="1402" height="1403" alt="image" src="https://github.com/user-attachments/assets/41aa3bb2-274d-4794-9fe0-790acd216d12" />
+
+
+
+
 Live site:  https://elinaa09.github.io/Elina-Land/
 
 #Things to find inside

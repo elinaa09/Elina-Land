@@ -50,5 +50,3 @@ spinBtn.addEventListener("click", function () {
         }, 1500);
         }, 4000);
 });
-
-

@@ -156,9 +156,24 @@ cat.addEventListener("click", function () {
    copyBtn.addEventListener("click", function(){
       navigator.clipboard.writeText("elinapande08@gmail.com");
       copyBtn.textContent = "copied :)";
-   });
+   })
 
 
+const jar = document.getElementById("jar");
+const factNote = document.getElementById("factNote");
+
+jar.addEventListener("click", function(){
+    factNote.textContent = facts[Math.floor(Math.random() * facts.length)];
+    factNote.style.display = "block";
+});
 
 
-   
+const facts = [
+    "html, css, js",
+    "python",
+    "Github",
+    "hosted bot in nest",
+    "deployed in vercel",
+    "Burpsuit",
+    "Try Hack Me"
+];

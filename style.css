@@ -175,7 +175,7 @@ width: auto;
 .contact-box{
   position: absolute;
   left: 60px;
-  top:19%;
+  top:15%;
   transform:translateY(-50%) rotate(-2deg);
   width: 260px;
   background: white;
@@ -201,4 +201,32 @@ width: auto;
   color: #000;
   text-decoration: underline;
   cursor: pointer;
+}
+
+/* jar */
+
+#jarArea{
+  position:fixed;
+  left: 20px;
+  bottom: 20px;
+  width: 200px;
+  text-align: center;
+}
+
+#jar{
+  width:200px;
+  cursor:pointer;
+  mix-blend-mode: multiply;
+  transition: transform 0.2s;
+}
+
+#jar:hover {
+  transform: rotate(-6deg) scale(1.05);
+}
+
+#factNote {
+  display: none;
+  background: #ffe66d;
+  border: 2px solid black;
+  box-shadow: 3px 3px 0 black;
 }

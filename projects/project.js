@@ -1,7 +1,9 @@
 const shows = document.querySelectorAll(".show");
 
-exhibits.forEach(function (card) {
-  const tilt = Math.random() * 6 - 3;   // a number between -3 and 3
-  card.style.transform = "rotate(" + tilt + "deg)";
-});
 
+shows.forEach(function (card) {
+  const tilt = Math.random() * 10 - 5;
+  const moveY = Math.random() * 40-20;
+  const moveX = Math.random() * 30 - 15;
+  card.computedStyleMap.transform = "translate(" +moveX + "px, " + moveY + "px) rotate(" + tilt + "deg)";
+  });

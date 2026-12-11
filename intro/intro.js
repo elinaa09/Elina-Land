@@ -5,8 +5,8 @@ const clickSound = new Audio("assets/click.mp3");
 
 // waving
 const frames = [
-    "../assets/wave1.png",
-    "../assets/wave2.png"
+    "assets/wave1.png",
+    "assets/wave2.png"
 ];
 
 frames.forEach(function (path) {

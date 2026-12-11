@@ -147,7 +147,7 @@ width: auto;
 }
 
 @keyframes fall {
-  to { transform: translateY(110vh) rotate(360);}
+  to { transform: translateY(110vh) rotate(360deg);}
 }
 
 /* when caught*/

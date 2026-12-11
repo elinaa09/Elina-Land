@@ -103,4 +103,52 @@ cat.addEventListener("click", function () {
     setTimeout(function() {
        bubble.style.display = "none";
     }, 1500);
-    });
+    })
+
+
+    function makeStar () {
+      const star = document.createElement("span");
+      star.className = "star"
+      star.textContent = "★";
+      star.style.left = Math.random() *95 + "vw"
+      star.style.animationDuration = 5 + Math.random() * 4 + "s";   // some fall faster than others
+      document.body.appendChild(star);
+
+      star.addEventListener("click", function(){
+         const box = star.getBoundingClientRect();   // where the star is right now
+         star.style.top = box.top +"px";     // freeze it there   
+         star.classList.add("caught");      
+         burst(box.left + box.width / 2, box.top + box.height / 2);
+         clickSound.currentTime = 0;
+         clickSound.play();
+      });
+
+      star.addEventListener("animationend", function(){
+         star.remove();
+      });
+    }
+
+    function burst(x,y) {
+      for (let i = 0; i < 8; i++) {
+         const bit = document.createElement("span");
+         bit.className = "bit";
+         bit.textContent = "+";
+         bit.style.left = x + "px";
+         bit.style.top = y + "px";
+         document.body.appendChild(bit);
+
+         const angle = (i / 8) * Math.PI * 2;
+         setTimeout(function (){
+            bit.style.transform = "translate(" + Math.cos(angle) * 60 + "px, " + Math.sin(angle) * 60 + "px)";
+            bit.style.opacity = 0;
+         }, 10);
+
+         setTimeout(function () {
+            bit.remove();
+         }, 600);
+      }
+   }
+
+   setInterval(makeStar, 1200); // a new star every 1.2 seconds
+
+   

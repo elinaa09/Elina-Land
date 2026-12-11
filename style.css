@@ -130,14 +130,14 @@ width: auto;
   white-space: nowrap;
   -webkit-text-stroke: 0;     /* stops the bold cat outline affecting the text */
   color: black;
-};
+}
 
 
 /* star */
 .star {
   position: fixed;
   top: -40px;
-  font-size: 22px;
+  font-size: 40px;
   color: #ffe66d;
   -webkit-text-stroke: 1.5px black;
   cursor: pointer;
@@ -151,7 +151,7 @@ width: auto;
 }
 
 /* when caught*/
-.start.caught {
+.star.caught {
   animation: spinBurst 0.5s forwards;
 }
 

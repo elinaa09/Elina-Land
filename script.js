@@ -111,7 +111,7 @@ cat.addEventListener("click", function () {
       star.className = "star"
       star.textContent = "★";
       star.style.left = Math.random() *95 + "vw"
-      star.style.animationDuration = 5 + Math.random() * 4 + "s";   // some fall faster than others
+      star.style.animationDuration = 8 + Math.random() * 4 + "s";   // some fall faster than others
       document.body.appendChild(star);
 
       star.addEventListener("click", function(){

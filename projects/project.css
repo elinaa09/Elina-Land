@@ -6,7 +6,7 @@
 
 body {
     min-height: 100vh;
-    background-image: url("assets/elinaland.jpg");
+    background-image: url("../assets/elinaland.jpg");
     background-size: cover;
     background-attachment: fixed;
     font-family: "Patrick Hand", cursive;

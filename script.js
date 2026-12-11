@@ -169,11 +169,12 @@ jar.addEventListener("click", function(){
 
 
 const facts = [
-    "html, css, js",
-    "python",
-    "Github",
-    "hosted bot in nest",
-    "deployed in vercel",
-    "Burpsuit",
-    "Try Hack Me"
+    "knows html, css, js",
+    "know python",
+    "uses Github",
+    "have hosted bot in nest",
+    "have deployed in vercel",
+    "Knows Burpsuit",
+    "Try Hack Me",
+    "veryyy intrested in cybersecurity"
 ];

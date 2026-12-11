@@ -29,7 +29,7 @@ document.addEventListener("click", function () {
 const facts = [
     "Mac Demarco is mine favouritee artist",
     "No matter what music is always playing in my head",
-    "I loveee animals",
+    "I lovee animals",
     "I hate loud noises"
 ];
 

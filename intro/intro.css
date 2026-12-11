@@ -157,16 +157,23 @@ a.happy-note {
 }
 
 .happy-note {
-  background: white;
+  position: relative;      
   display: inline-block;
+  width: 220px;            
+  background: white;
   font-family: "Patrick Hand", cursive;
-  font-size: 2rem;          
-  padding: 15px 40px;       
-  max-width: 500px;
-  padding: 20px;
+  font-size: 1.2rem;       
+  padding: 20px 15px 15px;
   border: 3px solid black;
-  margin: 40px 0 25px;
   border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+  text-align: left;
   transform: rotate(-2deg);
+}
+
+.happy-wall {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 35px;
 }
 
